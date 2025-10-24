@@ -1,0 +1,268 @@
+/* Calculator */
+.calculator-app {
+    display: flex;
+    flex-direction: column;
+    background: #1C1C1E;
+    padding: 12px;
+    gap: 8px;
+}
+
+.calculator-display {
+    background: #2C2C2E;
+    padding: 20px 16px;
+    text-align: right;
+    font-size: 48px;
+    font-weight: 300;
+    color: white;
+    border-radius: 8px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    word-break: break-all;
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.calc-button {
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.1s ease;
+    color: white;
+    background: #505050;
+}
+
+.calc-button:hover {
+    filter: brightness(1.2);
+}
+
+.calc-button:active {
+    filter: brightness(0.9);
+    transform: scale(0.95);
+}
+
+.calc-button.operator {
+    background: var(--macos-orange);
+    font-size: 28px;
+}
+
+.calc-button.function {
+    background: #A0A0A0;
+    color: black;
+    font-size: 20px;
+}
+
+.calc-button.zero {
+    grid-column: span 2;
+    border-radius: 40px;
+}
+
+/* TextEdit */
+.textedit-app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: white;
+}
+
+.textedit-toolbar {
+    display: flex;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #F5F5F5;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.textedit-button {
+    padding: 6px 12px;
+    border: 1px solid #CCC;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.1s;
+}
+
+.textedit-button:hover {
+    background: #E8E8E8;
+}
+
+.textedit-button:active {
+    background: #D0D0D0;
+}
+
+.textedit-editor {
+    flex: 1;
+    padding: 20px;
+    outline: none;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #000;
+    overflow-y: auto;
+}
+
+/* Finder */
+.finder-app {
+    display: flex;
+    height: 100%;
+    background: #1E1E1E;
+}
+
+.finder-sidebar {
+    width: 180px;
+    background: rgba(40, 40, 40, 0.6);
+    backdrop-filter: blur(40px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 12px 0;
+    overflow-y: auto;
+}
+
+.finder-section {
+    margin-bottom: 16px;
+}
+
+.finder-section-title {
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.finder-item {
+    padding: 6px 12px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.1s;
+}
+
+.finder-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.finder-item.active {
+    background: var(--macos-blue);
+    color: white;
+}
+
+.finder-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.finder-path {
+    padding: 8px 16px;
+    background: rgba(50, 50, 50, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.finder-files {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 16px;
+    align-content: start;
+}
+
+.finder-file {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.1s;
+}
+
+.finder-file:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.finder-file.selected {
+    background: var(--macos-blue);
+}
+
+.finder-file-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.finder-file-name {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.85);
+    text-align: center;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+/* Terminal */
+.terminal-app {
+    background: #1E1E1E;
+    padding: 16px;
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4AF626;
+    overflow-y: auto;
+    height: 100%;
+}
+
+.terminal-line {
+    margin-bottom: 4px;
+}
+
+.terminal-prompt {
+    color: #4AF626;
+}
+
+.terminal-input-line {
+    display: flex;
+    gap: 8px;
+}
+
+.terminal-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #4AF626;
+    font-family: inherit;
+    font-size: inherit;
+}
+
+.terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 16px;
+    background: #4AF626;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}

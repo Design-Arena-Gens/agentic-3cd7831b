@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --macos-blue: #007AFF;
+    --macos-red: #FF3B30;
+    --macos-yellow: #FFCC00;
+    --macos-green: #34C759;
+    --macos-orange: #FF9500;
+    --macos-purple: #AF52DE;
+    --macos-gray: #8E8E93;
+    --macos-bg: #1E1E1E;
+    --macos-sidebar: #2C2C2E;
+    --macos-window: #282828;
+    --macos-text: #FFFFFF;
+    --macos-text-secondary: #98989D;
+    --macos-border: rgba(255, 255, 255, 0.1);
+    --macos-shadow: rgba(0, 0, 0, 0.5);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d1b3d 50%, #1a1a2e 100%);
+    color: var(--macos-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#desktop {
+    position: absolute;
+    top: 24px;
+    left: 0;
+    right: 0;
+    bottom: 80px;
+    z-index: 0;
+}
+
+#windows-container {
+    position: absolute;
+    top: 24px;
+    left: 0;
+    right: 0;
+    bottom: 80px;
+    z-index: 1;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Text Selection */
+::selection {
+    background: var(--macos-blue);
+    color: white;
+}
+
+/* Focus Outline */
+:focus-visible {
+    outline: 2px solid var(--macos-blue);
+    outline-offset: 2px;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--macos-blue);
+    outline-offset: -2px;
+}
